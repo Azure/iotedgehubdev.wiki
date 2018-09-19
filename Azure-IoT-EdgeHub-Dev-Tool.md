@@ -58,8 +58,10 @@ In Azure IoT EdgeHub Dev Tool, module management part is implemented through lev
 Besides, the routes configuration of edgeHub is set locally instead of edgeHub device twin. edgeHub provides a flag to get routes configuration from environment variable. EdgeHub Dev Tool uses this flag to set the routes into environment.
 
 Following table summerizes the design detail
+
   |                     | IoT Edge Runtime | iotedgehubdev |
   | ------------------- |:----------------------------:|:-------------:|
   | Connection Credential | Security Daemon | Connection String |
   | Module Management | edgeAgent | Docker Compose |
   | edgeHub Routes | edgeHub Device Twin | Environment Variable |
+
