@@ -26,7 +26,7 @@ The Azure IoT EdgeHub Dev Tool simplifes the deployment and security parts of Az
 
   |                     | IoT Edge Runtime | iotedgehubdev |
   | ------------------- |:----------------------------:|:-------------:|
-  | Security Daemon | YES | **No** |
+  | Security Daemon | YES | **NO** |
   | edgeAgent | YES | **NO** |
   | edgeHub | YES | YES |
 
