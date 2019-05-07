@@ -1,5 +1,4 @@
 ### start command failed
----
 * #### Error: Access is denied: C:\ProgramData\iotedgehubdev\data\certs\edge-device-ca 
   > Please try to remove folder "C:\ProgramData\iotedgehubdev\data" and then run `iotedgehubdev setup -c "<edge-device-connection-string>"` again.
 
@@ -14,13 +13,11 @@
 
 
 ### modulecred command failed
----
 * #### Cannot find config file.
   > Try to run `iotedgehubdev setup -c "<edge-device-connection-string>"` first. 
 
 
 ### setup command failed
----
 * #### IO Error when exporting certs for ID: edge-device-ca. 
   > Please try to remove folder "C:\ProgramData\iotedgehubdev\data" and then run `iotedgehubdev setup -c "<edge-device-connection-string>"` again
 
