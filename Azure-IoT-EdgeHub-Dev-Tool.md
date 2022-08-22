@@ -18,7 +18,7 @@ The following table compares the steps needed to run the solution on the IoT Edg
 
 ## Components Comparison
 The Azure IoT Edge Runtime sits on the IoT Edge device, and performs management and communictaion operations. It consists of 
-- Seruity Daemon: It manages the credential of each IoT Edge Module and provide the credential to IoT Edge Module to open connection to edgeHub.
+- Security Daemon: It manages the credential of each IoT Edge Module and provide the credential to IoT Edge Module to open connection to edgeHub.
 - edgeAgent: It gets the deployment of IoT Edge Device **from IoT Hub**. And it installs and starts each IoT Edge Module according to the deployment. It also ensures that IoT Edge Modules are always running and reports module health to the cloud.
 - edgeHub: Enables the communication between downstream leaf devices and IoT Edge device, the communication between modules on the IoT Edge device, and also the communication between IoT Edge device and the cloud.
 
